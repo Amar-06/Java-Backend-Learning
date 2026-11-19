@@ -8,8 +8,8 @@ public class JDBCConnection {
         try {
             // Step 1: Database details
             String url = "jdbc:postgresql://localhost:5432/demo";
-            String username = "postgres";
-            String password = "amar7739";
+            String username = "postgres_userid";
+            String password = "Your_Password";
 
             // Step 2: Load Driver (Optional in modern JDBC)
             Class.forName("org.postgresql.Driver");
